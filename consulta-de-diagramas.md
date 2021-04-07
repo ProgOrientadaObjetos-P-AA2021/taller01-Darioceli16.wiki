@@ -32,6 +32,8 @@ Diagrama UML auxiliar que permite definir estereotipos personalizados, valores e
 ### Diagrama de estructura compuesta
 Muestra la estructura interna (incluidas las partes y los conectores) de un clasificador estructurado.
 
+***
+
 ## Diagramas de comportamiento
 A diferencia de los diagramas estructurales, muestran como se comporta un sistema de información de forma dinámica. Es decir, describe los cambios que sufre un sistema a través del tiempo cuando está en ejecución. Hay un total de siete diagramas de comportamiento, clasificados de la siguiente forma:
 
@@ -43,6 +45,8 @@ Describe un conjunto de acciones (casos de uso) que algunos sistemas o sistemas 
 
 ### Diagrama de máquina de estados
 Se utiliza para modelar el comportamiento discreto a través de transiciones de estados finitos. Además de expresar el comportamiento de una parte del sistema, las máquinas de estado también se pueden usar para expresar el protocolo de uso de parte de un sistema.
+
+***
 
 ## Diagramas de interacción.
 Es un subconjunto de los diagramas de comportamiento. Comprende los siguientes diagramas:
@@ -58,3 +62,4 @@ Se centran en las condiciones que cambian dentro y entre las líneas de vida a l
 
 ### Diagrama global de interacciones
 Los diagramas global de interacciones brindan una descripción general del flujo de control donde los nodos del flujo son interacciones o usos de interacción.
+▷_ Todos los diagramas UML. Teoría y ejemplos. (2020, 16 agosto). DiagramasUML.com. https://diagramasuml.com/_
