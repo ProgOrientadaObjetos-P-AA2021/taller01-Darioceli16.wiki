@@ -62,4 +62,5 @@ Se centran en las condiciones que cambian dentro y entre las líneas de vida a l
 
 ### Diagrama global de interacciones
 Los diagramas global de interacciones brindan una descripción general del flujo de control donde los nodos del flujo son interacciones o usos de interacción.
+
 ▷_ Todos los diagramas UML. Teoría y ejemplos. (2020, 16 agosto). DiagramasUML.com. https://diagramasuml.com/_
